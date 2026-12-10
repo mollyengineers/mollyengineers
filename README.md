@@ -3,7 +3,7 @@
 mollyengineers/mollyengineers is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 You can click the Preview link to take a look at your changes. -->
  
-![Python](https://img.shields.io/badge/Python-E7FDFE?logo=python&logoColor=000000) ![Linux](https://img.shields.io/badge/Linux-E7FDFE?logo=Linux&logoColor=000000) ![Supabase](https://img.shields.io/badge/Supabase-E7FDFE?logo=supabase&logoColor=000000) ![Google Cloud](https://img.shields.io/badge/Google_Cloud-E7FDFE?logo=googlecloud&logoColor=000000) ![FastAPI](https://img.shields.io/badge/FastAPI-E7FDFE?logo=fastapi&logoColor=000000)
+![Python](https://img.shields.io/badge/Python-BDE9FC?logo=python&logoColor=000000) ![Linux](https://img.shields.io/badge/Linux-BDE9FC?logo=Linux&logoColor=000000) ![Supabase](https://img.shields.io/badge/Supabase-BDE9FC?logo=supabase&logoColor=000000) ![Google Cloud](https://img.shields.io/badge/Google_Cloud-BDE9FC?logo=googlecloud&logoColor=000000) ![FastAPI](https://img.shields.io/badge/FastAPI-BDE9FC?logo=fastapi&logoColor=000000)
 
 <p align="left">
  I'm a 𝗦𝗼𝗳𝘁𝘄𝗮𝗿𝗲 𝗘𝗻𝗴𝗶𝗻𝗲𝗲𝗿;  QA, Test & Backend. I'm currently working on my Bachelor of Science in Software Engineering (expected May 2027). I have a strong interest in the health & wellness domains, whether it's wearable tech, health tech, or medical software. I have experience working in regulated environments, including ISO, FDA, HIPAA, CLIA. I'm always trying to learn as much as I can. Overall, I just like to solve problems & build things.
@@ -26,7 +26,7 @@ I completed a 530-hour Software Engineer Internship through the DEED program, wh
 
 <br>
 
-![Top Langs](https://github-readme-stats-fast.vercel.app/api/top-langs/?username=mollyengineers&layout=compact&title_color=000000&text_color=000000&bg_color=E3F1F2&border_color=#D3D3D3)
+![Top Langs](https://github-readme-stats-fast.vercel.app/api/top-langs/?username=mollyengineers&layout=compact&title_color=000000&text_color=000000&bg_color=BDE9FC&border_color=#D3D3D3)
 
 
 
