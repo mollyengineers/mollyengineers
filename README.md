@@ -6,14 +6,13 @@ You can click the Preview link to take a look at your changes. -->
 ![Python](https://img.shields.io/badge/Python-E7FDFE?logo=python&logoColor=000000) ![Linux](https://img.shields.io/badge/Linux-E7FDFE?logo=Linux&logoColor=000000) ![Supabase](https://img.shields.io/badge/Supabase-E7FDFE?logo=supabase&logoColor=000000) ![Google Cloud](https://img.shields.io/badge/Google_Cloud-E7FDFE?logo=googlecloud&logoColor=000000) ![FastAPI](https://img.shields.io/badge/FastAPI-E7FDFE?logo=fastapi&logoColor=000000)
 
 <p align="left">
- I'm a 𝗦𝗼𝗳𝘁𝘄𝗮𝗿𝗲 𝗘𝗻𝗴𝗶𝗻𝗲𝗲𝗿; Backend & Python. I'm currently working on my Bachelor of Science in Software Engineering (expected May 2027). I have a strong interest in the health & ecommerce domains, whether it's wearable tech, health tech, or ecommerce & fashion software. I'm always trying to learn as much as I can. Overall, I just like to solve problems & build things.
+ I'm a 𝗦𝗼𝗳𝘁𝘄𝗮𝗿𝗲 𝗘𝗻𝗴𝗶𝗻𝗲𝗲𝗿;  QA, Test & Backend. I'm currently working on my Bachelor of Science in Software Engineering (expected May 2027). I have a strong interest in the health & wellness domains, whether it's wearable tech, health tech, or medical software. I have experience working in regulated environments, including ISO, FDA, HIPAA, CLIA. I'm always trying to learn as much as I can. Overall, I just like to solve problems & build things.
  <br>
 
 𝗜𝗻𝘁𝗲𝗿𝗻𝘀𝗵𝗶𝗽 <br>
 I completed a 530-hour Software Engineer Internship through the DEED program, where I founded [🔗 SLATE01](https://github.com/SLATE01hq) and worked independently with a program mentor. I did front-end and cloud development, deploying a website with Firebase CLI and setting up Google Cloud Platform, including redirect URLs and IAM permissions.
 
-𝗗𝗲𝘃𝗲𝗹𝗼𝗽𝗺𝗲𝗻𝘁 𝗦𝗲𝘁𝘂𝗽 <br>
-Currently my IDE of choice is VS Code, I use Ubuntu 26.04 on my main PC. I have another laptop set up with Ubuntu 26.04 bare bones as a homelab with Mistral 7B running for experimentation. Extensions: PlatformIO IDE, Ruff, AREPL, Better Comments
+
 <br><br>
 
 | 𝗣𝗿𝗼𝗷𝗲𝗰𝘁𝘀 | ​𝗧𝗲𝗰𝗵 𝗦𝘁𝗮𝗰𝗸 |
